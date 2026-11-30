@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=240&section=header&text=hello%2C%20friend.&fontSize=46&fontColor=00ff66&fontAlignY=40&desc=fsociety%20%7C%20eps1.0_hellofriend.mov&descAlignY=64&descAlign=50&descSize=16&descColor=0a3d0a" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=240&section=header&text=hello%2C%20friend.&fontSize=46&fontColor=00ff66&fontAlignY=40&descAlignY=64&descAlign=50&descSize=16&descColor=0a3d0a" width="100%" alt="Header" />
 
 <br>
 
