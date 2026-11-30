@@ -60,9 +60,9 @@
 ```text
 root@fsociety:~$ whoami --verbose
 name:         [REDACTED]
-alias:        elliot · mr.robot
+alias:        [REDACTED]
 role:         security analyst / systems architect
-employer:     Allsafe Security (former) · E Corp (undercover)
+employer:     [REDACTED]
 clearance:    none — and that's the point
 ego:          disabled
 trust:        not installed
