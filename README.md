@@ -130,13 +130,6 @@ offensive/   defensive/   languages/   infra/   tradecraft/
 | **Infra** | `Linux` `Docker` `Git` `MySQL` `VPN` · домены, DNS, сетевые сегменты |
 | **Tradecraft** | ОСINT, крипто, обход идентификации, OPSEC, работа с логами |
 
-### 🎧 Вне терминала
-
-- 🎵 Винил: Joy Division, The Pixies — «убежать от реальности в аналог».
-- ☕ Кофе как единственный легальный стимулятор.
-- 📓 Психотерапия: раз в неделю, всё равно вру.
-
----
 
 ## 💻 `eps1.5_builds.mov` — SELECTED BUILDS
 
