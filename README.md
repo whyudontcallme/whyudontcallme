@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=07090b&height=220&section=header&text=MUSO%20SHOKIROV&fontSize=48&fontColor=00ff66&fontAlignY=38&desc=17%20y.o.%20%7C%20AI-Augmented%20Full-Stack%20Developer%20%7C%20fsociety%20mindset&descAlignY=60&descAlign=50&descSize=18&descColor=e6f7ec" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=07090b&height=220&section=header&text=WHYUDONTCALLME&fontSize=48&fontColor=00ff66&fontAlignY=38&desc=17%20y.o.%20%7C%20AI-Augmented%20Full-Stack%20Developer%20%7C%20fsociety%20mindset&descAlignY=60&descAlign=50&descSize=18&descColor=e6f7ec" width="100%" alt="Header" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2400&pause=1000&color=00FF66&center=true&vCenter=true&width=800&lines=%24+whoami+--verbose;%3E+dev+from+St.+Petersburg;%24+cat+philosophy.txt;%3E+AI+is+a+force+multiplier%2C+never+a+crutch;%24+deploy+production_service;%3E+Full-Stack+%7C+Telegram+Business+Bots+%7C+WebGL+3D" alt="Typing SVG" />
@@ -44,7 +44,7 @@
 <h3 align="center">⚡ SYSTEM TELEMETRY &amp; OVERCLOCK STATUS ⚡</h3>
 
 <p align="center">
-  <img src="./widgets/telemetry.svg" alt="System telemetry — Muso Shokirov" width="100%" />
+  <img src="./widgets/telemetry.svg" alt="System telemetry — why" width="100%" />
 </p>
 
 <p align="center">
@@ -55,21 +55,6 @@
   <img src="https://img.shields.io/badge/ACCESS-ROOT-ff0055?style=for-the-badge&labelColor=0d1217" alt="Root access" />
 </p>
 
----
-
-## 👤 Обо мне &amp; Инженерная философия
-
-- ⚡ **Возраст:** Мне **17 лет**, Санкт-Петербург (удалённо / проектная работа / Full-time).
-- 🧠 **ИИ как экзоскелет, а не костыль:**  
-  Слабые программисты используют нейросети как костыль, маскирующий пробелы в базе.  
-  **Для меня ИИ — это мультипликатор силы (force multiplier):**
-  - **Мгновенный MVP за часы:** сборка рабочего решения со сложной логикой, пока другие только пишут спецификацию.
-  - **Глубокий фундамент:** я знаю, как устроены алгоритмы, Event Loop, сокеты, заголовки и безопасность на уровне байтов, поэтому контролирую каждую строчку сгенерированного кода.
-  - **Стресс-тестирование:** автогенерация десятков граничных кейсов (edge cases) и уязвимостей до релиза в прод.
-- 🚀 **Практика:** 35+ публичных репозиториев, коммерческие запуски в B2B, Telegram Business системы с реальной аудиторией, WebGL 3D.
-- 🛡️ **Интересы:** веб-архитектура, безопасность, Telegram Bot &amp; Business API, эвристические алгоритмы, Linux.
-
----
 
 ## 🛠️ Skill Matrix
 
@@ -134,13 +119,8 @@
 | :--- | :--- | :--- | :--- |
 | ⚪ **[Chronos](https://github.com/whyudontcallme/chronos)** | 3D визуализация потери времени и прокрастинации в реальном времени. Интерактивная сфера деформируется по мере отвлечения. | `JavaScript` `WebGL` `Canvas` `CSS3` | [🌐 Демо](https://whyudontcallme.github.io/chronos/Chronos.html) • [🐙 Репо](https://github.com/whyudontcallme/chronos) |
 | 🎙️ **[Voice-Translator](https://github.com/whyudontcallme/Voice-Translator)** | Голосовой переводчик на 16 языков: распознавание голоса с микрофона, каскадный перевод (Google/MyMemory/Bing) и голосовой синтез. | `Web Speech API` `JavaScript` `REST APIs` | [🐙 Репо](https://github.com/whyudontcallme/Voice-Translator) |
-| 📅 **[Schedule PWA](https://github.com/whyudontcallme/schedule)** | Мобильное PWA-расписание: автоопределение чётности недель, таймер текущей пары, офлайн-режим и экспорт в чаты. | `PWA` `JavaScript` `Offline Cache` | [🐙 Репо](https://github.com/whyudontcallme/schedule) |
 | 👁️ **[All-Seeing TG Bot](https://github.com/whyudontcallme/spy-seeing-Telegram-bot)** | Бот для Telegram Business: аудит удалённых и отредактированных сообщений в личных чатах с уведомлением владельца. | `Python 3` `Telegram Business API` `DB` | [🐙 Репо](https://github.com/whyudontcallme/spy-seeing-Telegram-bot) |
-| 🏭 **[IK-Sushka](https://github.com/whyudontcallme/ik-sushka)** | Коммерческий веб-портал промышленного оборудования с Vercel Serverless релеем в Telegram и калькуляторами. | `HTML5` `CSS3` `JavaScript` `Vercel API` | [🌐 Сайт](https://ik-sushka.vercel.app) • [🐙 Репо](https://github.com/whyudontcallme/ik-sushka) |
-| 🌱 **[GAIA-RU](https://github.com/whyudontcallme/gayanew)** | Корпоративный сайт дистрибьютора GAIA Corp. с инженерным интерактивным калькулятором окупаемости и каталогом. | `JavaScript` `HTML5` `CSS Grid/Flex` | [🐙 Репо](https://github.com/whyudontcallme/gayanew) |
-| ✨ **[MIR Club](https://github.com/whyudontcallme/mirclub)** | Веб-платформа с витриной сервисов компании, личным кабинетом и плавными CSS-анимациями. | `JavaScript` `CSS Animations` `Netlify` | [🐙 Репо](https://github.com/whyudontcallme/mirclub) |
 | 🧭 **[A* Algorithm](https://github.com/whyudontcallme/astar)** | Реализация эвристического алгоритма A* (A-Star) на Python для эффективного поиска кратчайшего пути на сетках с препятствиями. | `Python 3` `Algorithms` `Graph Theory` | [🐙 Репо](https://github.com/whyudontcallme/astar) |
-| ⛺ **[YanaBot](https://github.com/whyudontcallme/yanabot)** | Telegram-ассистент правовой и регламентной поддержки вожатых детских оздоровительных лагерей. | `Python` `Telegram Bot API` | [🐙 Репо](https://github.com/whyudontcallme/yanabot) |
 | 🛡️ **[DeepGuard](https://github.com/whyudontcallme/deepguard)** | Инструментарий мониторинга безопасности сетевого контура и проверки открытых портов. | `Python` `Network Auditing` `Linux` | [🐙 Репо](https://github.com/whyudontcallme/deepguard) |
 
 ---
