@@ -12,6 +12,8 @@
  ██║     ███████║╚██████╔╝╚██████╗██║███████╗   ██║      ██║
  ╚═╝     ╚══════╝ ╚═════╝  ╚═════╝╚═╝╚══════╝   ╚═╝      ╚═╝
 ```
+<br>
+
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=00FF66&center=true&vCenter=true&width=760&lines=root%40fsociety:~%24+whoami;%3E+security+analyst+%2F%2F+ego:+disabled;%3E+employer:%5BREDACTED%5D;%24+paranoia+--check;ok" alt="Typing SVG" />
