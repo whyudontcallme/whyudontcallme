@@ -1,159 +1,119 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=07090b&height=220&section=header&text=WHYUDONTCALLME&fontSize=48&fontColor=00ff66&fontAlignY=38&desc=17%20y.o.%20%7C%20AI-Augmented%20Full-Stack%20Developer%20%7C%20fsociety%20mindset&descAlignY=60&descAlign=50&descSize=18&descColor=e6f7ec" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=07090b&height=220&section=header&text=fsociety&fontSize=52&fontColor=00ff66&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI-Augmented%20Engineering%20%7C%20think%20in%20systems&descAlignY=60&descAlign=50&descSize=17&descColor=e6f7ec" width="100%" alt="Header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2400&pause=1000&color=00FF66&center=true&vCenter=true&width=800&lines=%24+whoami+--verbose;%3E+dev+from+St.+Petersburg;%24+cat+philosophy.txt;%3E+AI+is+a+force+multiplier%2C+never+a+crutch;%24+deploy+production_service;%3E+Full-Stack+%7C+Telegram+Business+Bots+%7C+WebGL+3D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=1000&color=00FF66&center=true&vCenter=true&width=800&lines=%24+whoami+--verbose;%3E+full-stack+developer+%7C+fsociety+mindset;%24+cat+philosophy.txt;%3E+AI+is+a+force+multiplier%2C+never+a+crutch;%24+./deploy+--production;%3E+WebGL+3D+%7C+Telegram+Bots+%7C+LLM+Pipelines" alt="Typing SVG" />
 </a>
-
-<br><br>
-
-<p align="center">
-  <a href="https://t.me/byecash">
-    <img src="https://img.shields.io/badge/TELEGRAM-@byecash-00ff66?style=for-the-badge&logo=telegram&logoColor=000&labelColor=0d1217" alt="Telegram" />
-  </a>
-  &nbsp;
-  <a href="mailto:whyudontcallme@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-whyudontcallme%40gmail.com-00e5ff?style=for-the-badge&logo=gmail&logoColor=000&labelColor=0d1217" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/whyudontcallme">
-    <img src="https://img.shields.io/badge/GITHUB-whyudontcallme-ffffff?style=for-the-badge&logo=github&logoColor=00ff66&labelColor=0d1217" alt="GitHub" />
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20FOR%20HIRE-ff0055?style=for-the-badge&labelColor=0d1217" alt="Status" />
-</p>
-
----
-
-> *"What if what we see isn't the real world, but just a guess of our minds? What if we're only seeing a distorted image that we'll never fully understand?"*  
-> — **Elliot Alderson [fsociety]**
-
----
-
-</div>
-
-<!--
-  IMPORTANT: custom HUD widgets (telemetry / skills / achievements) live in ./widgets/*.svg
-  Copy the whole "widgets" folder into your profile repo (whyudontcallme/whyudontcallme)
-  so the relative paths below resolve. Everything else loads from public services.
--->
 
 <br>
 
-<h3 align="center">⚡ SYSTEM TELEMETRY &amp; OVERCLOCK STATUS ⚡</h3>
-
 <p align="center">
-  <img src="./widgets/telemetry.svg" alt="System telemetry — why" width="100%" />
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff66?style=for-the-badge&labelColor=0d1217" alt="Status" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/MODE-fsociety-00e5ff?style=for-the-badge&labelColor=0d1217" alt="Mode" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/ENCRYPTION-AES--256-ff0055?style=for-the-badge&labelColor=0d1217" alt="Encryption" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/AI-force%20multiplier-00ff66?style=for-the-badge&labelColor=0d1217" alt="AI" />
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/RANK-S%2B-00ff66?style=for-the-badge&labelColor=0d1217" alt="Rank S+" />
-  <img src="https://img.shields.io/badge/AGILITY-99.4%25-00e5ff?style=for-the-badge&labelColor=0d1217" alt="Agility 99.4%" />
-  <img src="https://img.shields.io/badge/CODE_ACCURACY-99.8%25-00ff66?style=for-the-badge&labelColor=0d1217" alt="Code accuracy 99.8%" />
-  <img src="https://img.shields.io/badge/AI_SYNERGY-x10-00e5ff?style=for-the-badge&labelColor=0d1217" alt="AI synergy x10" />
-  <img src="https://img.shields.io/badge/ACCESS-ROOT-ff0055?style=for-the-badge&labelColor=0d1217" alt="Root access" />
-</p>
-
-
-## 🛠️ Skill Matrix
-
-<p align="center">
-  <img src="./widgets/skills.svg" alt="Skill matrix — Frontend, Backend, WebGL, Security, AI-Augmented Engineering" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,threejs,nodejs,express,fastapi,git,github,docker,linux,kali,bash,vercel,netlify,sqlite,postman,vscode&perline=10&theme=dark" alt="Tech Stack" />
-</p>
-
-### 🤖 Что мы с ИИ делаем на ура (AI-Augmented Engineering)
-- ✦ **Сверхбыстрый запуск MVP:** от голой идеи до живого работающего сервиса с деплоем за один день.
-- ✦ **Генерация нетривиальных edge-кейсов:** автоматический поиск уязвимостей в бизнес-логике и покрытие тестами.
-- ✦ **Интеллектуальный рефакторинг:** оптимизация сложности $O(n)$, повышение читаемости и архитектурной чистоты.
-- ✦ **Интеграция LLM &amp; нейросетевых API:** построение пайплайнов с OpenAI, Claude и локальными моделями.
-- ✦ **Продвинутый Prompt Engineering:** системные промпты, function calling и автономные цепочки выполнения.
 
 ---
 
-## 📊 Live GitHub Telemetry
-
-<div align="center">
-
-<img src="https://github-readme-stats-one.vercel.app/api?username=whyudontcallme&show_icons=true&theme=matrix&hide_border=false&border_color=00ff66&bg_color=07090b&title_color=00ff66&text_color=e6f7ec&icon_color=00ff66&count_private=true&include_all_commits=true&custom_title=%E2%9A%A1%20DEVELOPER%20METRICS" width="49%" alt="GitHub Stats" />
-<img src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=whyudontcallme&layout=compact&theme=matrix&hide_border=false&border_color=00ff66&bg_color=07090b&title_color=00ff66&text_color=e6f7ec&custom_title=%F0%9F%9B%A0%EF%B8%8F%20CORE%20LANGUAGES" width="49%" alt="Top Languages" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com/?user=whyudontcallme&theme=matrix&background=07090b&border=00ff66&ring=00ff66&fire=00e5ff&currStreakLabel=00ff66&currStreakNum=00ff66&sideNums=e6f7ec&sideLabels=e6f7ec&dates=e6f7ec&stroke=00ff66&hide_border=false" width="98.5%" alt="Streak Stats" />
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=whyudontcallme&theme=github_dark" width="98.5%" alt="Profile Details" />
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=whyudontcallme&theme=github_dark" width="49%" alt="Repos per Language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=whyudontcallme&theme=github_dark" width="49%" alt="Most Commit Language" />
+> *"What if what we see isn't the real world, but just a guess of our minds? What if we're only seeing a distorted image that we'll never fully understand?"*
+> — **Elliot Alderson**
 
 </div>
 
-<!--
-  If the stats card ever stops loading, swap the host with one of these mirrors:
-    https://github-readme-stats.vercel.app              (official, often rate-limited)
-    https://github-readme-stats-sigma-five.vercel.app   (mirror)
--->
+<br>
+
+## 📟 `0x01` — WHOAMI
+
+```bash
+$ whoami --verbose
+> role:       full-stack developer
+> focus:      systems that ship, not slides that promise
+> method:     AI-augmented engineering — I drive, the model accelerates
+> bias:       small abstractions, explicit state, no magic
+> status:     building · open to interesting problems
+
+$ cat principles.txt
+> 1. Сначала задача, потом фреймворк.
+> 2. ИИ умножает инженера — он не заменяет инженера.
+> 3. Код читают люди. Машина его просто выполняет.
+> 4. Меньше слоёв — меньше места, где всё ломается.
+```
 
 ---
 
-## 🏅 Unlocked Achievements
+## ⚡ SYSTEM TELEMETRY
 
 <p align="center">
-  <img src="./widgets/achievements.svg" alt="Unlocked achievements" width="100%" />
+  <img src="https://img.shields.io/badge/STACK-JS%20%7C%20TS%20%7C%20PY-00ff66?style=for-the-badge&labelColor=0d1217" />
+  <img src="https://img.shields.io/badge/RENDER-WebGL%20%7C%20Canvas-00e5ff?style=for-the-badge&labelColor=0d1217" />
+  <img src="https://img.shields.io/badge/RUNTIME-Node%20%7C%20Python-00ff66?style=for-the-badge&labelColor=0d1217" />
+  <img src="https://img.shields.io/badge/DEPLOY-Docker%20%7C%20CI-00e5ff?style=for-the-badge&labelColor=0d1217" />
+  <img src="https://img.shields.io/badge/MODEL-LLM%20Pipelines-ff0055?style=for-the-badge&labelColor=0d1217" />
 </p>
 
----
-
-## 💻 Избранные проекты
-
-| Проект | Описание | Стек | Ссылки |
-| :--- | :--- | :--- | :--- |
-| ⚪ **[Chronos](https://github.com/whyudontcallme/chronos)** | 3D визуализация потери времени и прокрастинации в реальном времени. Интерактивная сфера деформируется по мере отвлечения. | `JavaScript` `WebGL` `Canvas` `CSS3` | [🌐 Демо](https://whyudontcallme.github.io/chronos/Chronos.html) • [🐙 Репо](https://github.com/whyudontcallme/chronos) |
-| 🎙️ **[Voice-Translator](https://github.com/whyudontcallme/Voice-Translator)** | Голосовой переводчик на 16 языков: распознавание голоса с микрофона, каскадный перевод (Google/MyMemory/Bing) и голосовой синтез. | `Web Speech API` `JavaScript` `REST APIs` | [🐙 Репо](https://github.com/whyudontcallme/Voice-Translator) |
-| 👁️ **[All-Seeing TG Bot](https://github.com/whyudontcallme/spy-seeing-Telegram-bot)** | Бот для Telegram Business: аудит удалённых и отредактированных сообщений в личных чатах с уведомлением владельца. | `Python 3` `Telegram Business API` `DB` | [🐙 Репо](https://github.com/whyudontcallme/spy-seeing-Telegram-bot) |
-| 🧭 **[A* Algorithm](https://github.com/whyudontcallme/astar)** | Реализация эвристического алгоритма A* (A-Star) на Python для эффективного поиска кратчайшего пути на сетках с препятствиями. | `Python 3` `Algorithms` `Graph Theory` | [🐙 Репо](https://github.com/whyudontcallme/astar) |
-| 🛡️ **[DeepGuard](https://github.com/whyudontcallme/deepguard)** | Инструментарий мониторинга безопасности сетевого контура и проверки открытых портов. | `Python` `Network Auditing` `Linux` | [🐙 Репо](https://github.com/whyudontcallme/deepguard) |
-
----
-
 <!--
-  🐍 CONTRIBUTION SNAKE — optional, enable the Action first.
-  Workflow file: portfolio/github-workflows/snake.yml
-  Place it at:   .github/workflows/snake.yml
-  Then uncomment the block below:
-
-  ## 🐍 Contribution Snake
+  Если хочешь тяжёлый HUD — положи в ./widgets/*.svg и раскомментируй:
 
   <p align="center">
-    <img src="https://raw.githubusercontent.com/whyudontcallme/whyudontcallme/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
+    <img src="./widgets/telemetry.svg" alt="System telemetry" width="100%" />
   </p>
-
-  ---
 -->
 
-## 📬 Связаться со мной
+---
+
+## 🛠️ `0x02` — SKILL MATRIX
 
 <p align="center">
-  <b>Открыт к предложениям о работе, коммерческим проектам и стажировкам.</b><br>
-  Напишите напрямую в Telegram для быстрого ответа:
+  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,threejs,nodejs,express,fastapi,git,github,docker,linux,bash,vercel,sqlite,postman,vscode&perline=10&theme=dark" alt="Tech Stack" />
+</p>
+
+### 🤖 AI-Augmented Engineering
+
+- ✦ **MVP за один день:** от голой идеи до живого сервиса с деплоем.
+- ✦ **Edge-cases на автомате:** поиск дыр в бизнес-логике и покрытие тестами.
+- ✦ **Рефакторинг с головой:** сложность $O(n)$, читаемость, чистая архитектура.
+- ✦ **LLM-пайплайны:** OpenAI / Claude / локальные модели, function calling.
+- ✦ **Prompt engineering:** системные промпты и автономные цепочки выполнения.
+
+### 🧩 Что умею руками
+
+| Область | Стек |
+| :--- | :--- |
+| **Frontend** | `JS` `TS` `HTML` `CSS3` `WebGL` `Three.js` `Canvas` |
+| **Backend** | `Node.js` `Express` `FastAPI` `Python 3` `REST` |
+| **Data & Bots** | `Telegram Bot API` `SQLite` `Web Speech API` |
+| **DevOps** | `Git` `GitHub` `Docker` `Linux` `Bash` `CI/CD` |
+| **Craft** | `Algorithms` `Graph Theory` `Network Auditing` |
+
+---
+
+## 💻 `0x03` — SELECTED BUILDS
+
+| Проект | Описание | Стек | Links |
+| :--- | :--- | :--- | :--- |
+| ⚪ **Chronos** | 3D-визуализация потери времени: сфера деформируется по мере прокрастинации. | `JavaScript` `WebGL` `Canvas` `CSS3` | [🌐 Demo](https://whyudontcallme.github.io/chronos/Chronos.html) • [🐙 Repo](https://github.com/whyudontcallme/chronos) |
+| 🎙️ **Voice-Translator** | Голосовой переводчик на 16 языках: распознавание с микрофона, каскадный перевод, синтез речи. | `Web Speech API` `JavaScript` `REST` | [🐙 Repo](https://github.com/whyudontcallme/Voice-Translator) |
+| 👁️ **All-Seeing Bot** | Telegram Business: аудит удалённых и отредактированных сообщений с уведомлением владельца. | `Python 3` `Telegram API` `DB` | [🐙 Repo](https://github.com/whyudontcallme/spy-seeing-Telegram-bot) |
+| 🧭 **A\*** | Эвристический поиск кратчайшего пути на сетках с препятствиями. | `Python 3` `Algorithms` `Graph Theory` | [🐙 Repo](https://github.com/whyudontcallme/astar) |
+| 🛡️ **DeepGuard** | Мониторинг сетевого контура и проверка открытых портов. | `Python` `Network Auditing` `Linux` | [🐙 Repo](https://github.com/whyudontcallme/deepguard) |
+
+---
+
+## 📬 `0x04` — CONTACT
+
+<p align="center">
+  <b>Открыт к предложениям о работе и коммерческим проектам.</b><br>
+  Быстрый ответ — в Telegram:
 </p>
 
 <p align="center">
-  <a href="https://t.me/byecash">
-    <img src="https://img.shields.io/badge/TELEGRAM-@byecash-00ff66?style=for-the-badge&logo=telegram&logoColor=000&labelColor=0d1217" alt="Telegram" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:whyudontcallme@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-whyudontcallme@gmail.com-00e5ff?style=for-the-badge&logo=gmail&logoColor=000&labelColor=0d1217" alt="Email" />
+  <a href="https://t.me/defsolator">
+    <img src="https://img.shields.io/badge/TELEGRAM-@defsolator-00ff66?style=for-the-badge&logo=telegram&logoColor=000&labelColor=0d1217" alt="Telegram" />
   </a>
 </p>
 
