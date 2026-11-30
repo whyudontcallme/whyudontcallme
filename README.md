@@ -1,124 +1,173 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=07090b&height=220&section=header&text=fsociety&fontSize=52&fontColor=00ff66&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI-Augmented%20Engineering%20%7C%20think%20in%20systems&descAlignY=60&descAlign=50&descSize=17&descColor=e6f7ec" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=240&section=header&text=hello%2C%20friend.&fontSize=46&fontColor=00ff66&fontAlignY=40&desc=fsociety%20%7C%20eps1.0_hellofriend.mov&descAlignY=64&descAlign=50&descSize=16&descColor=0a3d0a" width="100%" alt="Header" />
+
+<br>
+
+```
+ ███████╗███████╗ ██████╗  ██████╗██╗███████╗████████╗██╗   ██╗
+ ██╔════╝██╔════╝██╔═══██╗██╔════╝██║██╔════╝╚══██╔══╝╚██╗ ██╔╝
+ █████╗  ███████╗██║   ██║██║     ██║█████╗     ██║    ╚████╔╝
+ ██╔══╝  ╚════██║██║   ██║██║     ██║██╔══╝     ██║     ╚██╔╝
+ ██║     ███████║╚██████╔╝╚██████╗██║███████╗   ██║      ██║
+ ╚═╝     ╚══════╝ ╚═════╝  ╚═════╝╚═╝╚══════╝   ╚═╝      ╚═╝
+```
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=1000&color=00FF66&center=true&vCenter=true&width=800&lines=%24+whoami+--verbose;%3E+full-stack+developer+%7C+fsociety+mindset;%24+cat+philosophy.txt;%3E+AI+is+a+force+multiplier%2C+never+a+crutch;%24+./deploy+--production;%3E+WebGL+3D+%7C+Telegram+Bots+%7C+LLM+Pipelines" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=00FF66&center=true&vCenter=true&width=760&lines=root%40fsociety:~%24+whoami;%3E+security+analyst+%2F%2F+ego:+disabled;%3E+employer:%5BREDACTED%5D;%24+paranoia+--check;ok" alt="Typing SVG" />
 </a>
 
 <br>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff66?style=for-the-badge&labelColor=0d1217" alt="Status" />
+  <img src="https://img.shields.io/badge/ANONYMOUS-yes-00ff66?style=for-the-badge&labelColor=000000" alt="Anonymous" />
   &nbsp;
-  <img src="https://img.shields.io/badge/MODE-fsociety-00e5ff?style=for-the-badge&labelColor=0d1217" alt="Mode" />
+  <img src="https://img.shields.io/badge/EGO-DISABLED-00e5ff?style=for-the-badge&labelColor=000000" alt="Ego" />
   &nbsp;
-  <img src="https://img.shields.io/badge/ENCRYPTION-AES--256-ff0055?style=for-the-badge&labelColor=0d1217" alt="Encryption" />
+  <img src="https://img.shields.io/badge/TRUST-NOT%20INSTALLED-ff0055?style=for-the-badge&labelColor=000000" alt="Trust" />
   &nbsp;
-  <img src="https://img.shields.io/badge/AI-force%20multiplier-00ff66?style=for-the-badge&labelColor=0d1217" alt="AI" />
+  <img src="https://img.shields.io/badge/SLEEP-unavailable-00ff66?style=for-the-badge&labelColor=000000" alt="Sleep" />
 </p>
 
 ---
 
-> *"What if what we see isn't the real world, but just a guess of our minds? What if we're only seeing a distorted image that we'll never fully understand?"*
+> *"I'm not a hero. I'm a high-functioning sociopath."*
 > — **Elliot Alderson**
 
 </div>
 
-<br>
+---
 
-## 📟 `0x01` — WHOAMI
+## 📼 `eps1.0_hellofriend.mov` — MANIFESTO
 
-```bash
-$ whoami --verbose
-> role:       full-stack developer
-> focus:      systems that ship, not slides that promise
-> method:     AI-augmented engineering — I drive, the model accelerates
-> bias:       small abstractions, explicit state, no magic
-> status:     building · open to interesting problems
+```text
+Ты читаешь это, значит думаешь, что контролируешь,
+что смотришь. Но ты просто скроллишь.
 
-$ cat principles.txt
-> 1. Сначала задача, потом фреймворк.
-> 2. ИИ умножает инженера — он не заменяет инженера.
-> 3. Код читают люди. Машина его просто выполняет.
-> 4. Меньше слоёв — меньше места, где всё ломается.
+Система не спрашивает разрешения.
+Она продаёт тебе выбор и называет это свободой.
+
+Я не ломаю системы. Я показываю,
+что их никогда и не было — только обещание.
 ```
 
 ---
 
-## ⚡ SYSTEM TELEMETRY
+## 📟 `eps1.1_whoami.mov` — WHOAMI
 
-<p align="center">
-  <img src="https://img.shields.io/badge/STACK-JS%20%7C%20TS%20%7C%20PY-00ff66?style=for-the-badge&labelColor=0d1217" />
-  <img src="https://img.shields.io/badge/RENDER-WebGL%20%7C%20Canvas-00e5ff?style=for-the-badge&labelColor=0d1217" />
-  <img src="https://img.shields.io/badge/RUNTIME-Node%20%7C%20Python-00ff66?style=for-the-badge&labelColor=0d1217" />
-  <img src="https://img.shields.io/badge/DEPLOY-Docker%20%7C%20CI-00e5ff?style=for-the-badge&labelColor=0d1217" />
-  <img src="https://img.shields.io/badge/MODEL-LLM%20Pipelines-ff0055?style=for-the-badge&labelColor=0d1217" />
-</p>
+```bash
+root@fsociety:~$ whoami --verbose
+name:         [REDACTED]
+alias:        elliot · mr.robot
+role:         security analyst / systems architect
+employer:     Allsafe Security (former) · E Corp (undercover)
+clearance:    none — and that's the point
+ego:          disabled
+trust:        not installed
+sleep:        unavailable
+dependencies: coffee, vinyl, no witnesses
 
-<!--
-  Если хочешь тяжёлый HUD — положи в ./widgets/*.svg и раскомментируй:
+root@fsociety:~$ cat principles.txt
+> 1. Показывай исходник. Всё остальное — маркетинг.
+> 2. Минимум слоёв: каждый слой — это ещё одна дверь, о которой забыли.
+> 3. Не доверяй тому, кто не может объяснить, как это сломается.
+> 4. Паранойя — не болезнь, это code review.
+> 5. Люди — самый слабый звеньевой протокол. Обходи аккуратно.
 
-  <p align="center">
-    <img src="./widgets/telemetry.svg" alt="System telemetry" width="100%" />
-  </p>
--->
+root@fsociety:~$ tail -n 3 /var/log/elliot.log
+[ok]   build passed. twice.
+[warn] trust: dependency not found.
+[ok]   ego: disabled successfully.
+```
 
 ---
 
-## 🛠️ `0x02` — SKILL MATRIX
+## 🕳️ `eps1.2_history.mov` — CAREER LOG
+
+```bash
+root@fsociety:~$ cat ~/career.log
+2014  Allsafe Security — junior analyst      status: noticed
+2015  Allsafe Security — incident response   status: overworked
+2016  fsociety — founder, sole developer     status: disbanded
+2016  E Corp — network engineer              status: cover intact
+2017  Ecoin — ledger rewritten               status: evidence: none
+2018  everything                             status: still running
+
+root@fsociety:~$ history | wc -l
+      0        # хорошая работа не оставляет следов
+```
+
+---
+
+## ⚡ `eps1.3_overclock.mov` — SYSTEM TELEMETRY
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,threejs,nodejs,express,fastapi,git,github,docker,linux,bash,vercel,sqlite,postman,vscode&perline=10&theme=dark" alt="Tech Stack" />
+  <img src="https://img.shields.io/badge/DOMAIN-red%20team-00ff66?style=for-the-badge&labelColor=000000" />
+  <img src="https://img.shields.io/badge/DOMAIN-blue%20team-00e5ff?style=for-the-badge&labelColor=000000" />
+  <img src="https://img.shields.io/badge/CRYPTO-AES%20%7C%20RSA-00ff66?style=for-the-badge&labelColor=000000" />
+  <img src="https://img.shields.io/badge/OSINT-obsessed-00e5ff?style=for-the-badge&labelColor=000000" />
+  <img src="https://img.shields.io/badge/SOCIAL%20ENG-subtle-ff0055?style=for-the-badge&labelColor=000000" />
 </p>
 
-### 🤖 AI-Augmented Engineering
+---
 
-- ✦ **MVP за один день:** от голой идеи до живого сервиса с деплоем.
-- ✦ **Edge-cases на автомате:** поиск дыр в бизнес-логике и покрытие тестами.
-- ✦ **Рефакторинг с головой:** сложность $O(n)$, читаемость, чистая архитектура.
-- ✦ **LLM-пайплайны:** OpenAI / Claude / локальные модели, function calling.
-- ✦ **Prompt engineering:** системные промпты и автономные цепочки выполнения.
+## 🛠️ `eps1.4_skills.mov` — SKILL MATRIX
 
-### 🧩 Что умею руками
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,bash,linux,kali,git,docker,mysql,vscode,postman,gnome&perline=10&theme=dark" alt="Stack" />
+</p>
 
-| Область | Стек |
+```bash
+root@fsociety:~$ ls ~/skills
+offensive/   defensive/   languages/   infra/   tradecraft/
+```
+
+| Область | Что внутри |
 | :--- | :--- |
-| **Frontend** | `JS` `TS` `HTML` `CSS3` `WebGL` `Three.js` `Canvas` |
-| **Backend** | `Node.js` `Express` `FastAPI` `Python 3` `REST` |
-| **Data & Bots** | `Telegram Bot API` `SQLite` `Web Speech API` |
-| **DevOps** | `Git` `GitHub` `Docker` `Linux` `Bash` `CI/CD` |
-| **Craft** | `Algorithms` `Graph Theory` `Network Auditing` |
+| **Offensive** | Пентесты, red team, social engineering, phishing-сценарии, physical access |
+| **Defensive** | Incident response, forensics, hardening, мониторинг контура, аудит портов |
+| **Languages** | `Python 3` `Bash` `JavaScript` `SQL` · читаю `C` и ассемблер |
+| **Infra** | `Linux` `Docker` `Git` `MySQL` `VPN` · домены, DNS, сетевые сегменты |
+| **Tradecraft** | ОСINT, крипто, обход идентификации, OPSEC, работа с логами |
+
+### 🎧 Вне терминала
+
+- 🎵 Винил: Joy Division, The Pixies — «убежать от реальности в аналог».
+- ☕ Кофе как единственный легальный стимулятор.
+- 📓 Психотерапия: раз в неделю, всё равно вру.
 
 ---
 
-## 💻 `0x03` — SELECTED BUILDS
+## 💻 `eps1.5_builds.mov` — SELECTED BUILDS
 
-| Проект | Описание | Стек | Links |
+| Проект | Описание | Стек | Статус |
 | :--- | :--- | :--- | :--- |
-| ⚪ **Chronos** | 3D-визуализация потери времени: сфера деформируется по мере прокрастинации. | `JavaScript` `WebGL` `Canvas` `CSS3` | [🌐 Demo](https://whyudontcallme.github.io/chronos/Chronos.html) • [🐙 Repo](https://github.com/whyudontcallme/chronos) |
-| 🎙️ **Voice-Translator** | Голосовой переводчик на 16 языках: распознавание с микрофона, каскадный перевод, синтез речи. | `Web Speech API` `JavaScript` `REST` | [🐙 Repo](https://github.com/whyudontcallme/Voice-Translator) |
-| 👁️ **All-Seeing Bot** | Telegram Business: аудит удалённых и отредактированных сообщений с уведомлением владельца. | `Python 3` `Telegram API` `DB` | [🐙 Repo](https://github.com/whyudontcallme/spy-seeing-Telegram-bot) |
-| 🧭 **A\*** | Эвристический поиск кратчайшего пути на сетках с препятствиями. | `Python 3` `Algorithms` `Graph Theory` | [🐙 Repo](https://github.com/whyudontcallme/astar) |
-| 🛡️ **DeepGuard** | Мониторинг сетевого контура и проверка открытых портов. | `Python` `Network Auditing` `Linux` | [🐙 Repo](https://github.com/whyudontcallme/deepguard) |
+| ⚫ **fsociety** | Коллектив и его веб-сайт: манифест, видеообращения, версия правды, которую не показывают. | `Python` `PHP` `Tor` `onion` | `DISBANDED` |
+| 🛞 **Red Wheelbarrow** | Личный блог-журнал. Психические заметки, наблюдения, паранойя — всё в одном репозитории. | `Markdown` `Static Site` `Journal` | `ONLINE` |
+| 🏢 **Allsafe Playbooks** | Внутренние регламенты реагирования на инциденты для корпоративного контура. | `Python` `Bash` `SIEM` | `SEALED` |
+| 📡 **fsociety Broadcast** | Одна минута на весь город: то, что корпорация не хотела, чтобы ты увидел. | `FFmpeg` `Tor` `OpSec` | `ARCHIVED` |
+| 🪙 **Ecoin Ledger** | Правка одного баланса в системе, которая убедила всех, что балансов нет. | `SQL` `Crypto` `Ledger` | `NO EVIDENCE` |
 
 ---
 
-## 📬 `0x04` — CONTACT
+## 📬 `eps1.6_contact.mov` — CONTACT
 
-<p align="center">
-  <b>Открыт к предложениям о работе и коммерческим проектам.</b><br>
-  Быстрый ответ — в Telegram:
-</p>
+```bash
+root@fsociety:~$ ./contact --status
+> channel:    закрыт
+> reason:     адрес — это уязвимость
+> fallback:   если очень нужно — ты уже знаешь, где меня искать
+```
 
-<p align="center">
-  <a href="https://t.me/defsolator">
-    <img src="https://img.shields.io/badge/TELEGRAM-@defsolator-00ff66?style=for-the-badge&logo=telegram&logoColor=000&labelColor=0d1217" alt="Telegram" />
-  </a>
-</p>
+```text
+┌──────────────────────────────────────────┐
+│  OPSEC: не оставляй адрес в публичном   │
+│  профиле. Профиль — это тоже след.       │
+└──────────────────────────────────────────┘
+```
 
 <br>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=07090b&height=120&section=footer&text=THE%20WORLD%20IS%20CONTROLLED%20BY%20THOSE%20WHO%20CONTROL%20THE%20CODE&fontSize=16&fontColor=00ff66" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=140&section=footer&text=CONTROL%20IS%20AN%20ILLUSION&fontSize=18&fontColor=00ff66" width="100%" alt="Footer" />
 </div>
