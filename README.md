@@ -59,10 +59,10 @@
 ```bash
 root@fsociety:~$ whoami --verbose
 name:         [REDACTED]
-alias:        elliot · mr.robot
+alias:        -
 role:         security analyst / systems architect
-employer:     Allsafe Security (former) · E Corp (undercover)
-clearance:    none   and that's the point
+employer:     -
+clearance:    none and that's the point
 ego:          disabled
 trust:        not installed
 sleep:        unavailable
@@ -87,12 +87,12 @@ root@fsociety:~$ tail -n 3 /var/log/elliot.log
 
 ```bash
 root@fsociety:~$ cat ~/career.log
-2014  Allsafe Security   junior analyst      status: noticed
-2015  Allsafe Security   incident response   status: overworked
-2016  fsociety   founder, sole developer     status: disbanded
-2016  E Corp   network engineer              status: cover intact
-2017  Ecoin   ledger rewritten               status: evidence: none
-2018  everything                             status: still running
+2021  junior analyst      status: noticed
+2022  incident response   status: overworked
+2023  fsociety founder, sole developer     status: disbanded
+2024  network engineer    status: cover intact
+2025  ledger rewritten    status: evidence: none
+2026  everything          status: still running
 
 root@fsociety:~$ history | wc -l
       0        # хорошая работа не оставляет следов
