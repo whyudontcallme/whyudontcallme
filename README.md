@@ -5,12 +5,13 @@
 <br>
 
 ```
- ███████╗███████╗ ██████╗  ██████╗██╗███████╗████████╗██╗   ██╗
- ██╔════╝██╔════╝██╔═══██╗██╔════╝██║██╔════╝╚══██╔══╝╚██╗ ██╔╝
- █████╗  ███████╗██║   ██║██║     ██║█████╗     ██║    ╚████╔╝
- ██╔══╝  ╚════██║██║   ██║██║     ██║██╔══╝     ██║     ╚██╔╝
- ██║     ███████║╚██████╔╝╚██████╗██║███████╗   ██║      ██║
- ╚═╝     ╚══════╝ ╚═════╝  ╚═════╝╚═╝╚══════╝   ╚═╝      ╚═╝
+########  ######   #######   ######  #### ######## ######## ##    ##
+##       ##    ## ##     ## ##    ##  ##  ##          ##     ##  ##
+##       ##       ##     ## ##        ##  ##          ##      ####
+######    ######  ##     ## ##        ##  ######      ##       ##
+##             ## ##     ## ##        ##  ##          ##       ##
+##       ##    ## ##     ## ##    ##  ##  ##          ##       ##
+##        ######   #######   ######  #### ########    ##       ##
 ```
 
 <a href="https://git.io/typing-svg">
@@ -32,13 +33,13 @@
 ---
 
 > *"I'm not a hero. I'm a high-functioning sociopath."*
-> — **Elliot Alderson**
+>   **Elliot Alderson**
 
 </div>
 
 ---
 
-## 📼 `eps1.0_hellofriend.mov` — MANIFESTO
+## 📼 `eps1.0_hellofriend.mov`  MANIFESTO
 
 ```text
 Ты читаешь это, значит думаешь, что контролируешь,
@@ -48,12 +49,12 @@
 Она продаёт тебе выбор и называет это свободой.
 
 Я не ломаю системы. Я показываю,
-что их никогда и не было — только обещание.
+что их никогда и не было  только обещание.
 ```
 
 ---
 
-## 📟 `eps1.1_whoami.mov` — WHOAMI
+## 📟 `eps1.1_whoami.mov`   WHOAMI
 
 ```bash
 root@fsociety:~$ whoami --verbose
@@ -61,18 +62,18 @@ name:         [REDACTED]
 alias:        elliot · mr.robot
 role:         security analyst / systems architect
 employer:     Allsafe Security (former) · E Corp (undercover)
-clearance:    none — and that's the point
+clearance:    none   and that's the point
 ego:          disabled
 trust:        not installed
 sleep:        unavailable
 dependencies: coffee, vinyl, no witnesses
 
 root@fsociety:~$ cat principles.txt
-> 1. Показывай исходник. Всё остальное — маркетинг.
-> 2. Минимум слоёв: каждый слой — это ещё одна дверь, о которой забыли.
+> 1. Показывай исходник. Всё остальное   маркетинг.
+> 2. Минимум слоёв: каждый слой   это ещё одна дверь, о которой забыли.
 > 3. Не доверяй тому, кто не может объяснить, как это сломается.
-> 4. Паранойя — не болезнь, это code review.
-> 5. Люди — самый слабый звеньевой протокол. Обходи аккуратно.
+> 4. Паранойя   не болезнь, это code review.
+> 5. Люди   самый слабый звеньевой протокол. Обходи аккуратно.
 
 root@fsociety:~$ tail -n 3 /var/log/elliot.log
 [ok]   build passed. twice.
@@ -82,15 +83,15 @@ root@fsociety:~$ tail -n 3 /var/log/elliot.log
 
 ---
 
-## 🕳️ `eps1.2_history.mov` — CAREER LOG
+## 🕳️ `eps1.2_history.mov`   CAREER LOG
 
 ```bash
 root@fsociety:~$ cat ~/career.log
-2014  Allsafe Security — junior analyst      status: noticed
-2015  Allsafe Security — incident response   status: overworked
-2016  fsociety — founder, sole developer     status: disbanded
-2016  E Corp — network engineer              status: cover intact
-2017  Ecoin — ledger rewritten               status: evidence: none
+2014  Allsafe Security   junior analyst      status: noticed
+2015  Allsafe Security   incident response   status: overworked
+2016  fsociety   founder, sole developer     status: disbanded
+2016  E Corp   network engineer              status: cover intact
+2017  Ecoin   ledger rewritten               status: evidence: none
 2018  everything                             status: still running
 
 root@fsociety:~$ history | wc -l
@@ -99,7 +100,7 @@ root@fsociety:~$ history | wc -l
 
 ---
 
-## ⚡ `eps1.3_overclock.mov` — SYSTEM TELEMETRY
+## ⚡ `eps1.3_overclock.mov`   SYSTEM TELEMETRY
 
 <p align="center">
   <img src="https://img.shields.io/badge/DOMAIN-red%20team-00ff66?style=for-the-badge&labelColor=000000" />
@@ -111,7 +112,7 @@ root@fsociety:~$ history | wc -l
 
 ---
 
-## 🛠️ `eps1.4_skills.mov` — SKILL MATRIX
+## 🛠️ `eps1.4_skills.mov`   SKILL MATRIX
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,bash,linux,kali,git,docker,mysql,vscode,postman,gnome&perline=10&theme=dark" alt="Stack" />
@@ -131,31 +132,31 @@ offensive/   defensive/   languages/   infra/   tradecraft/
 | **Tradecraft** | ОСINT, крипто, обход идентификации, OPSEC, работа с логами |
 
 
-## 💻 `eps1.5_builds.mov` — SELECTED BUILDS
+## 💻 `eps1.5_builds.mov`   SELECTED BUILDS
 
 | Проект | Описание | Стек | Статус |
 | :--- | :--- | :--- | :--- |
 | ⚫ **fsociety** | Коллектив и его веб-сайт: манифест, видеообращения, версия правды, которую не показывают. | `Python` `PHP` `Tor` `onion` | `DISBANDED` |
-| 🛞 **Red Wheelbarrow** | Личный блог-журнал. Психические заметки, наблюдения, паранойя — всё в одном репозитории. | `Markdown` `Static Site` `Journal` | `ONLINE` |
+| 🛞 **Red Wheelbarrow** | Личный блог-журнал. Психические заметки, наблюдения, паранойя   всё в одном репозитории. | `Markdown` `Static Site` `Journal` | `ONLINE` |
 | 🏢 **Allsafe Playbooks** | Внутренние регламенты реагирования на инциденты для корпоративного контура. | `Python` `Bash` `SIEM` | `SEALED` |
 | 📡 **fsociety Broadcast** | Одна минута на весь город: то, что корпорация не хотела, чтобы ты увидел. | `FFmpeg` `Tor` `OpSec` | `ARCHIVED` |
 | 🪙 **Ecoin Ledger** | Правка одного баланса в системе, которая убедила всех, что балансов нет. | `SQL` `Crypto` `Ledger` | `NO EVIDENCE` |
 
 ---
 
-## 📬 `eps1.6_contact.mov` — CONTACT
+## 📬 `eps1.6_contact.mov`   CONTACT
 
 ```bash
 root@fsociety:~$ ./contact --status
 > channel:    закрыт
-> reason:     адрес — это уязвимость
-> fallback:   если очень нужно — ты уже знаешь, где меня искать
+> reason:     адрес   это уязвимость
+> fallback:   если очень нужно   ты уже знаешь, где меня искать
 ```
 
 ```text
 ┌──────────────────────────────────────────┐
-│  OPSEC: не оставляй адрес в публичном   │
-│  профиле. Профиль — это тоже след.       │
+│  OPSEC: не оставляй адрес в публичном    │
+│  профиле. Профиль - это тоже след.       │
 └──────────────────────────────────────────┘
 ```
 
